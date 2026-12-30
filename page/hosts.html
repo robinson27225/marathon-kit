@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex" />
+  <meta name="referrer" content="no-referrer" />
+  <title>Marathon Livecast Hosts</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;0,700;1,400&family=Roboto+Mono&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
+  <link href="css/app.css" rel="stylesheet" />
+</head>
+<body>
+  <header class="kit-header">
+    <div class="container-lg d-flex flex-wrap justify-content-between gap-2">
+      <div>
+        <h1 class="h3 mb-0">Marathon Livecast Hosts</h1>
+        <p class="lead mb-0">Sign up to host livecasts for <span id="Marathon">the next marathon</span>.</p>
+      </div>
+      <div id="Login" class="small"></div>
+    </div>
+    <div class="container-lg">
+      <div id="Stats" class="stats" role="group" aria-label="Marathon totals" hidden></div>
+    </div>
+  </header>
+  <main class="container-lg my-4 desk">
+    <div id="Status" aria-live="polite"></div>
+    <div id="Page"><noscript>This page needs JavaScript.</noscript></div>
+    <div id="Announce" class="visually-hidden" aria-live="polite"></div>
+  </main>
+  <footer class="kit-footer">
+    <div class="container-lg d-flex flex-wrap justify-content-between gap-2">
+      <span id="Version"></span>
+      <span>Questions? Email <a href="mailto:Events@WikiTree.com">Events@WikiTree.com</a>. Created by <a href="https://www.wikitree.com/wiki/Robinson-27225">Robinson-27225</a>.</span>
+    </div>
+  </footer>
+  <script>
+    // WikiTree's server can hold back the page's code until the browser passes its security check, which leaves the page blank.
+    // Reloading runs that check. So: if the code didn't start, reload once, then offer a button. It's in the page itself
+    // because a separate file would be held back too.
+    addEventListener("load", function () {
+      var key = "marathonDesk.reloaded", tried = true;
+      var started = document.getElementById("Version").textContent !== "";
+      try {
+        tried = sessionStorage.getItem(key) === "1";
+        if (started) sessionStorage.removeItem(key); else sessionStorage.setItem(key, "1");
+      } catch (e) { tried = true; }
+      if (started) return;
+      if (!tried) { location.reload(); return; }
+      document.getElementById("Page").innerHTML = '<div class="form-group-box"><p>This page didn\'t finish loading, so the sign-in button can\'t show yet. Please reload it. If that doesn\'t help, update your browser, turn off any ad or script blocker for this page, or try a different browser.</p><button type="button" class="btn btn-primary" onclick="location.reload()">Reload the page</button></div>';
+    });
+  </script>
+  <script type="module" src="js/desk/hosts.js"></script>
+</body>
+</html>

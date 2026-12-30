@@ -1,0 +1,13 @@
+# Private or only useful on the author's computer
+private/
+START-HERE.md
+starter/
+.claude/
+.playwright-mcp/
+
+# Replaced by get-livecasts
+bookmarks/get-streamyard-livecasts.txt
+bookmarks/get-youtube-livecasts.txt
+
+.DS_Store
+node_modules/

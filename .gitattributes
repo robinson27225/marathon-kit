@@ -1,0 +1,5 @@
+*.js filter=private
+*.mjs filter=private
+*.gs filter=private
+*.html filter=private
+tools/private.mjs -filter

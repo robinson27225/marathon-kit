@@ -1,0 +1,463 @@
+{
+  "app": "marathon-kit",
+  "format": 1,
+  "version": "0.1.0",
+  "event": "connect-2027-01",
+  "parts": {
+    "connect-2027-01": {
+      "v": {
+        "start": "2027-01-15",
+        "name": "Connect-a-Thon XIX",
+        "code": "202701",
+        "badge": "connect_a_thon_xix",
+        "regId": "",
+        "video": "https://youtu.be/LANF6Etydz4",
+        "teamLinks": ""
+      },
+      "teams": [
+        {
+          "group": "USA",
+          "name": "Appalachia Roots",
+          "note": "",
+          "space": "Space:Appalachia_Team",
+          "captains": "Tester 1 (Tester-1), Tester 2 (Tester-2), Tester 3 (Tester-3)",
+          "details": "USA: [Appalachia](Project:Appalachia)",
+          "chat": "https://discord.com/channels/494893309152722955/1129171652069048320",
+          "picture": "https://www.wikitree.com/photo.php/8/81/Appalachia_Team-1.png",
+          "posted": false
+        },
+        {
+          "group": "Country",
+          "name": "Canadian Connectors",
+          "note": "",
+          "space": "Space:Canadian_Connectors",
+          "captains": "Tester 4 (Tester-4)",
+          "details": "Focus: [Canada](Project:Canada)",
+          "chat": "https://discord.com/channels/494893309152722955/834104279643193375",
+          "picture": "https://www.wikitree.com/photo.php/b/b7/Canadian_Connectors.png",
+          "posted": false
+        },
+        {
+          "group": "USA",
+          "name": "Cornbread Catchers",
+          "note": "Southern",
+          "space": "Space:Cornbread_Catchers",
+          "captains": "Tester 5 (Tester-5), Tester 6 (Tester-6)",
+          "details": "Focus: Southern US\n[Zoom sessions](Space:Team_Marathon_Zoom)",
+          "chat": "https://discord.com/channels/494893309152722955/805469969100832838",
+          "picture": "https://www.wikitree.com/photo.php/2/29/Cornbread_Catchers-1.png",
+          "posted": false
+        },
+        {
+          "group": "Non-Regional",
+          "name": "Discord Detectives",
+          "note": "",
+          "space": "Space:Discord_Detectives",
+          "captains": "Tester 7 (Tester-7), Tester 8 (Tester-8), Tester 9 (Tester-9)",
+          "details": "Focus: All profiles\nCome make friends!",
+          "chat": "https://discord.com/channels/494893309152722955/1354635675269599272",
+          "picture": "https://www.wikitree.com/photo.php/b/b4/Discord_Dynasty_Destroyers-1.jpg",
+          "posted": false
+        },
+        {
+          "group": "Country",
+          "name": "Flying Dutchmen",
+          "note": "",
+          "space": "Space:Flying_Dutchmen",
+          "captains": "Tester 10 (Tester-10), Tester 11 (Tester-11)",
+          "details": "Focus: [Netherlands](Project:Netherlands)",
+          "chat": "https://discord.com/channels/494893309152722955/835869997770866728",
+          "picture": "",
+          "posted": false
+        },
+        {
+          "group": "Country",
+          "name": "Germany Genies",
+          "note": "",
+          "space": "Space:Germany_Genies",
+          "captains": "Tester 12 (Tester-12)",
+          "details": "Focus: [Germany](Project:Germany)",
+          "chat": "https://discord.com/channels/494893309152722955/856522751173853194",
+          "picture": "https://www.wikitree.com/photo.php/b/b3/Germany_Genies-1.png",
+          "posted": false
+        },
+        {
+          "group": "Non-Regional",
+          "name": "Globetrotters",
+          "note": "",
+          "space": "Space:Globetrotters",
+          "captains": "Tester 13 (Tester-13)",
+          "details": "Focus: All profiles",
+          "chat": "https://discord.com/channels/494893309152722955/1156962147142742026",
+          "picture": "https://www.wikitree.com/photo.php/c/c4/Global_Proposal-1.png",
+          "posted": false
+        },
+        {
+          "group": "Non-Regional",
+          "name": "Grave Guardians",
+          "note": "Cemeterists",
+          "space": "Space:Grave_Guardians",
+          "captains": "Tester 14 (Tester-14), Tester 15 (Tester-15)",
+          "details": "Focus: [Cemeterist](Project:Cemeterist)",
+          "chat": "https://discord.com/channels/494893309152722955/1217179174934937730",
+          "picture": "https://www.wikitree.com/photo.php/e/ef/Grave_Guardians.png",
+          "posted": false
+        },
+        {
+          "group": "Country",
+          "name": "Irish Seanchaithe",
+          "note": "",
+          "space": "Space:Team_Irish_Seanchaithe",
+          "captains": "Tester 16 (Tester-16), Tester 17 (Tester-17)",
+          "details": "Focus: [Ireland](Project:Ireland)",
+          "chat": "https://discord.com/channels/494893309152722955/927770105344061482",
+          "picture": "https://www.wikitree.com/photo.php/d/d1/Team_Irish_Seanchaithe.png",
+          "posted": false
+        },
+        {
+          "group": "Country",
+          "name": "Kiwi Crew",
+          "note": "",
+          "space": "Space:The_Kiwi_Crew",
+          "captains": "Tester 18 (Tester-18), Tester 19 (Tester-19)",
+          "details": "Focus: [New Zealand](Project:New_Zealand)",
+          "chat": "https://discord.com/channels/494893309152722955/856523110056067092",
+          "picture": "https://www.wikitree.com/photo.php/3/36/The_Kiwi_Crew-4.png",
+          "posted": false
+        },
+        {
+          "group": "Non-Regional",
+          "name": "Legacy Heirs",
+          "note": "",
+          "space": "Space:Legacy_Heirs_Team_Thon_Page",
+          "captains": "Tester 20 (Tester-20), Tester 21 (Tester-21)",
+          "details": "Focus: All profiles",
+          "chat": "https://discord.com/channels/494893309152722955/856524227464396830",
+          "picture": "https://www.wikitree.com/photo.php/2/28/Legacy_Heirs_Team_Thon_Page-2.jpg",
+          "posted": false
+        },
+        {
+          "group": "USA",
+          "name": "Louisiana Roots",
+          "note": "",
+          "space": "Space:Louisiana_Roots",
+          "captains": "Tester 22 (Tester-22)",
+          "details": "Focus: [Louisiana](Project:Louisiana)",
+          "chat": "https://discord.com/channels/494893309152722955/1316436452371992647",
+          "picture": "",
+          "posted": false
+        },
+        {
+          "group": "USA",
+          "name": "Mid-Atlantic US",
+          "note": "",
+          "space": "Space:Team_New_York",
+          "captains": "Tester 23 (Tester-23), Tester 24 (Tester-24)",
+          "details": "Focus: [Connecticut](Project:Connecticut), [Delaware](Project:Delaware), [Maryland](Project:Maryland), [New Jersey](Project:New_Jersey), [New York](Project:New_York), [Pennsylvania](Project:Pennsylvania), [Virginia](Project:Virginia), Washington D.C., and [West Virginia](Project:West_Virginia)",
+          "chat": "https://discord.com/channels/494893309152722955/856523726300512296",
+          "picture": "https://www.wikitree.com/photo.php/d/dc/Team_New_York-8.jpg",
+          "posted": false
+        },
+        {
+          "group": "Country",
+          "name": "Mighty Oaks",
+          "note": "England",
+          "space": "Space:Mighty_Oaks",
+          "captains": "Tester 25 (Tester-25), Tester 26 (Tester-26)",
+          "details": "Focus: [England](Project:England)\n\"Quality over quantity.\"\nEncourages personal goals",
+          "chat": "https://discord.com/channels/494893309152722955/856523180091768873",
+          "picture": "https://www.wikitree.com/photo.php/d/d4/Mighty_Oaks.jpg",
+          "posted": false
+        },
+        {
+          "group": "USA",
+          "name": "Missouri Cousins",
+          "note": "",
+          "space": "Space:Team_Missouri_-_Source-A-Thon",
+          "captains": "Tester 27 (Tester-27)",
+          "details": "Focus: [Missouri](Project:Missouri) and surrounding states",
+          "chat": "https://discord.com/channels/494893309152722955/856523798413443072",
+          "picture": "https://www.wikitree.com/photo.php/6/65/Team_Missouri-2.png",
+          "posted": false
+        },
+        {
+          "group": "Non-Regional",
+          "name": "Musty, Dusty Team",
+          "note": "pre-1500",
+          "space": "Space:Musty_Dusty_Connect-A-Thon_2020",
+          "captains": "Tester 28 (Tester-28), Tester 29 (Tester-29)",
+          "details": "Focus: [Pre-1500 profiles](Help:Pre-1500_Profiles)",
+          "chat": "email",
+          "picture": "https://www.wikitree.com/photo.php/3/38/Musty_Dusty_Source-a-Thon_Page.png",
+          "posted": false
+        },
+        {
+          "group": "Non-Regional",
+          "name": "NEWTs",
+          "note": "new members",
+          "space": "Space:NEWT_Team_Page",
+          "captains": "Tester 30 (Tester-30), Tester 31 (Tester-31)",
+          "details": "Focus: New WikiTree Members\n[Zoom sessions](Space:Team_Marathon_Zoom)",
+          "chat": "https://discord.com/channels/494893309152722955/1217244796863774730",
+          "picture": "https://www.wikitree.com/photo.php/1/13/NEWT_Team_Page-1.png",
+          "posted": false
+        },
+        {
+          "group": "USA",
+          "name": "Nor'Easters",
+          "note": "",
+          "space": "Space:Nor%27easters_Team",
+          "captains": "Tester 32 (Tester-32)",
+          "details": "Focus: [Massachusetts](Project:Massachusetts), [Maine](Project:Maine), [New Hampshire](Project:New_Hampshire), [Vermont](Project:Vermont), [Rhode Island](Project:Rhode_Island), [Connecticut](Project:Connecticut), Nova Scotia, Newfoundland, New Brunswick, and Prince Edward Island",
+          "chat": "https://discord.com/channels/494893309152722955/856523887089418280",
+          "picture": "https://www.wikitree.com/photo.php/f/fa/Nor_easters_Team.png",
+          "posted": false
+        },
+        {
+          "group": "Country",
+          "name": "Nordic Navigators",
+          "note": "",
+          "space": "Space:Nordic_Navigators",
+          "captains": "Tester 33 (Tester-33)",
+          "details": "Focus: [Denmark](Project:Denmark), [Finland](Project:Finland), [Iceland](Project:Iceland), [Sweden](Project:Sweden), and [Norway](Project:Norway)",
+          "chat": "https://discord.com/channels/494893309152722955/924718745027489802",
+          "picture": "https://www.wikitree.com/photo.php/0/0c/Nordic_Navigators.jpg",
+          "posted": false
+        },
+        {
+          "group": "USA",
+          "name": "Northwest Terriers",
+          "note": "",
+          "space": "Space:Northwest_Terriers_Connect-a-Thon",
+          "captains": "Tester 34 (Tester-34), Tester 35 (Tester-35)",
+          "details": "Focus: [Ohio](Project:Ohio), [Indiana](Project:Indiana), [Illinois](Project:Illinois), [Michigan](Project:Michigan), [Minnesota](Project:Minnesota), and [Wisconsin](Project:Wisconsin)",
+          "chat": "https://discord.com/channels/494893309152722955/856524005657935872",
+          "picture": "https://www.wikitree.com/photo.php/5/53/Northwest_Terriers_Source-a-Thon-2.jpg",
+          "posted": false
+        },
+        {
+          "group": "Non-Regional",
+          "name": "Notables Network",
+          "note": "",
+          "space": "Space:Notables_Network",
+          "captains": "Tester 36 (Tester-36)",
+          "details": "Focus: [Notable figures](Project:Notables) and Non-notables too!",
+          "chat": "https://discord.com/channels/494893309152722955/1320798888851935292",
+          "picture": "https://www.wikitree.com/photo.php/6/60/Notables_Network-3.jpg",
+          "posted": false
+        },
+        {
+          "group": "Country",
+          "name": "Smoking Snakes",
+          "note": "Brazil",
+          "space": "Space:Cobras_Fumantes",
+          "captains": "Tester 37 (Tester-37), Tester 38 (Tester-38)",
+          "details": "Focus: [Brasil](Space:Project_Brazil)",
+          "chat": "https://discord.com/channels/494893309152722955/1091050343644794981",
+          "picture": "https://www.wikitree.com/photo.php/9/99/Cobras_Fumantes.png",
+          "posted": false
+        },
+        {
+          "group": "Country",
+          "name": "South African Springboks",
+          "note": "",
+          "space": "Space:Suid_Afrika_Team_Springbokke",
+          "captains": "Tester 39 (Tester-39), Tester 40 (Tester-40)",
+          "details": "Focus: [South Africa](Project:South_Africa)",
+          "chat": "https://discord.com/channels/494893309152722955/856523567008841729",
+          "picture": "https://www.wikitree.com/photo.php/9/99/Granny_s_pictures-15.png",
+          "posted": false
+        },
+        {
+          "group": "USA",
+          "name": "Southern Super Sweepers",
+          "note": "",
+          "space": "Space:Southern_Super_Sweepers",
+          "captains": "Tester 41 (Tester-41)",
+          "details": "Focus: [Alabama](Project:Alabama), [Arkansas](Project:Arkansas), [Florida](Project:Florida), [Georgia](Project:Georgia), [Louisiana](Project:Louisiana), [Mississippi](Project:Mississippi), [North Carolina](Project:North_Carolina), [Oklahoma](Project:Oklahoma), [South Carolina](Project:South_Carolina), [Tennessee](Project:Tennessee), and [Texas](Project:Texas)",
+          "chat": "https://discord.com/channels/494893309152722955/856524100843208744",
+          "picture": "https://www.wikitree.com/photo.php/1/19/Southern_Super_Sweepers-3.png",
+          "posted": false
+        },
+        {
+          "group": "USA",
+          "name": "Southwest Sunshiners",
+          "note": "",
+          "space": "Space:Southwest_Sunshiners",
+          "captains": "Tester 42 (Tester-42)",
+          "details": "Focus: [Arizona](Project:Arizona), [California](Project:California), [Colorado](Project:Colorado), [Nevada](Project:Nevada), [New Mexico](Project:New_Mexico), and [Utah](Project:Utah)",
+          "chat": "https://discord.com/channels/494893309152722955/805096435565330482",
+          "picture": "https://www.wikitree.com/photo.php/b/b5/Southwest_Sunshiners.jpg",
+          "posted": false
+        },
+        {
+          "group": "Non-Regional",
+          "name": "Splendid Spruces",
+          "note": "",
+          "space": "Space:The_Splendid_Spruces_Team",
+          "captains": "Tester 43 (Tester-43)",
+          "details": "Focus: All profiles",
+          "chat": "https://discord.com/channels/494893309152722955/1156962308988346469",
+          "picture": "https://www.wikitree.com/photo.php/9/9a/The_Splendid_Spruces_Team_Images.jpg",
+          "posted": false
+        },
+        {
+          "group": "Country",
+          "name": "Super Aussie Genies",
+          "note": "",
+          "space": "Space:Super_Aussie_Genies_-_SAG_Challenge_Team",
+          "captains": "Tester 44 (Tester-44), Tester 45 (Tester-45)",
+          "details": "Focus: [Australia](Project:Australia)",
+          "chat": "https://discord.com/channels/494893309152722955/1177650259502043207",
+          "picture": "https://www.wikitree.com/photo.php/c/c9/Test_Images-1.png",
+          "posted": false
+        },
+        {
+          "group": "Country",
+          "name": "Team Italy",
+          "note": "",
+          "space": "Space:Team_Italy-1",
+          "captains": "Tester 46 (Tester-46)",
+          "details": "Focus: [Italy](Project:Italy)",
+          "chat": "https://discord.com/channels/494893309152722955/856522809055641600",
+          "picture": "https://www.wikitree.com/photo.php/a/ac/Team_Italy-1.png",
+          "posted": false
+        },
+        {
+          "group": "Non-Regional",
+          "name": "Team L'Chaim",
+          "note": "",
+          "space": "Space:Team_L%E2%80%99Chaim",
+          "captains": "Tester 47 (Tester-47)",
+          "details": "Focus: [Jewish](Project:Jewish_Roots) profiles",
+          "chat": "https://discord.com/channels/494893309152722955/1051948452659085333",
+          "picture": "",
+          "posted": false
+        },
+        {
+          "group": "USA",
+          "name": "Team Massachusetts",
+          "note": "",
+          "space": "Space:Team_Massachusetts_-_-Thon_Page",
+          "captains": "Tester 48 (Tester-48)",
+          "details": "Focus: [Massachusetts](Project:Massachusetts)",
+          "chat": "https://discord.com/channels/494893309152722955/856523671542956052",
+          "picture": "https://www.wikitree.com/photo.php/c/c0/DBAZ-62.png",
+          "posted": false
+        },
+        {
+          "group": "Non-Regional",
+          "name": "Team Roses",
+          "note": "Black heritage and more",
+          "space": "Space:Team:_A_Rose_by_Any_Other_Name_-_Connect-A-Thon",
+          "captains": "Tester 49 (Tester-49)",
+          "details": "Focus: [US Black Heritage](Project:US_Black_Heritage)\n[Zoom sessions](Space:Team_Marathon_Zoom)",
+          "chat": "https://discord.com/channels/494893309152722955/496178957264355328",
+          "picture": "https://www.wikitree.com/photo.php/8/82/Team_A_Rose_By_Any_Other_Name_-_Source-a-Thon-3.png",
+          "posted": false
+        },
+        {
+          "group": "USA",
+          "name": "Team Virginia",
+          "note": "",
+          "space": "Space:Team_Virginia_2026_-_Connect-a-Thon",
+          "captains": "Tester 50 (Tester-50), Tester 51 (Tester-51)",
+          "details": "Focus: [Kentucky](Project:Kentucky), [West Virginia](Project:West_Virginia), and [Virginia](Project:Virginia)\nNon-competitive",
+          "chat": "email",
+          "picture": "https://www.wikitree.com/photo.php/7/77/M_Silva_WikiTree_Space-106.png",
+          "posted": false
+        },
+        {
+          "group": "Non-Regional",
+          "name": "Toddlin' Tortoises",
+          "note": "",
+          "space": "Space:ToddlinTortoisesConnect",
+          "captains": "Tester 52 (Tester-52), Tester 53 (Tester-53), Tester 54 (Tester-54)",
+          "details": "Focus: All profiles",
+          "chat": "https://discord.com/channels/494893309152722955/883075486144692314",
+          "picture": "https://www.wikitree.com/photo.php/a/ad/ToddlinTortoisesConnect-8.png",
+          "posted": false
+        },
+        {
+          "group": "Non-Regional",
+          "name": "Tree Nuts",
+          "note": "",
+          "space": "Space:Tree_Nuts",
+          "captains": "Tester 55 (Tester-55), Tester 56 (Tester-56)",
+          "details": "Focus: All profiles",
+          "chat": "https://discord.com/channels/494893309152722955/806919126064037899",
+          "picture": "https://www.wikitree.com/photo.php/7/77/Tree_Nuts.png",
+          "posted": false
+        },
+        {
+          "group": "Country",
+          "name": "Twisted Thistles",
+          "note": "Scotland",
+          "space": "Space:Twisted_Thistles",
+          "captains": "Tester 57 (Tester-57), Tester 58 (Tester-58)",
+          "details": "Focus: [Scotland](Project:Scotland)\n\"Quality over quantity.\"",
+          "chat": "https://discord.com/channels/494893309152722955/866413885598203945",
+          "picture": "https://www.wikitree.com/photo.php/7/7b/Twisted_Thistles-3.png",
+          "posted": false
+        },
+        {
+          "group": "USA",
+          "name": "Western Red Cedars",
+          "note": "",
+          "space": "Space:Western_Red_Cedars",
+          "captains": "Tester 59 (Tester-59)",
+          "details": "Focus: [Alaska](Project:Alaska), [Hawaii](Project:Hawaii), [Idaho](Project:Idaho), [Montana](Project:Montana), [Oregon](Project:Oregon), [Washington](Project:Washington_State), and [Wyoming](Project:Wyoming)",
+          "chat": "https://discord.com/channels/494893309152722955/804874046725554216",
+          "picture": "https://www.wikitree.com/photo.php/4/41/Western_Red_Cedars-16.png",
+          "posted": false
+        },
+        {
+          "group": "Country",
+          "name": "Wizards of Aus",
+          "note": "",
+          "space": "Space:Team_Australia_-_2017_Clean-a-Thon",
+          "captains": "Tester 60 (Tester-60)",
+          "details": "Focus: [Australia](Project:Australia)",
+          "chat": "https://discord.com/channels/494893309152722955/1177650259502043207",
+          "picture": "https://www.wikitree.com/photo.php/9/90/WizardsOfAus-7.png",
+          "posted": false
+        },
+        {
+          "group": "Country",
+          "name": "Banyan Tree",
+          "note": "India",
+          "space": "Space:Banyan_Tree",
+          "captains": "Tester 61 (Tester-61)",
+          "details": "Focus: India",
+          "chat": "https://discord.com/channels/494893309152722955/1063437351499595906",
+          "picture": "",
+          "posted": false
+        },
+        {
+          "group": "Country",
+          "name": "Eurovines",
+          "note": "Europe",
+          "space": "Space:The_Eurovines",
+          "captains": "Tester 62 (Tester-62)",
+          "details": "Focus: Europe",
+          "chat": "https://discord.com/channels/494893309152722955/1522335186375803131",
+          "picture": "",
+          "posted": false
+        },
+        {
+          "group": "Country",
+          "name": "French Fries",
+          "note": "",
+          "space": "Space:French_Fries",
+          "captains": "Tester 63 (Tester-63)",
+          "details": "Focus: France",
+          "chat": "https://discord.com/channels/494893309152722955/1153318057809281034",
+          "picture": "https://www.wikitree.com/photo.php/8/8e/French_Fries.png",
+          "posted": false
+        }
+      ],
+      "checked": {},
+      "notes": {}
+    }
+  }
+}
