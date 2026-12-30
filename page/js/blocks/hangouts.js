@@ -60,9 +60,9 @@ const october = () => [
 ];
 /**
  * The 19 slots, filled in as October 2026 had them. Change anyone who isn't hosting this time.
- * October was a Source-a-Thon, with two or more names drawn at each livecast. A Connect-a-Thon draws one.
+ * October was a Source-a-Thon, with two or more names drawn at each livecast. A Connect-a-Thon and a Clean-a-Thon draw one.
  */
-export const defaultSlots = (kind) => october().map((s) => (kind === "connect" && +s.draws > 0 ? { ...s, draws: "1" } : s));
+export const defaultSlots = (kind) => october().map((s) => ((kind === "connect" || kind === "clean") && +s.draws > 0 ? { ...s, draws: "1" } : s));
 /** True when the draws are still October's, as the kit filled them in for every marathon before 0.15.0. */
 export const octoberDraws = (slots) => october().every((s, i) => slots[i].draws === s.draws);
 export const SLOT_KEYS = Object.keys(defaultSlots()[0]);
@@ -217,7 +217,7 @@ export function hostTasksPage(d, v, slots, shared = {}) {
         const topic = s.focus === "Bingo" ? ["'''Bingo''' <br>", "Host: <br>"] : [`'''${s.focus}''' <br>`, "Host: <br>", `${s.focus}:${i === 1 && s.focus === "Question" ? ` What is the most interesting find / profile that you've ${w.did} this morning?` : ""}`];
         return [...welcome, ...topic, "", ...statsPart,
             "'''Prize'''<br>", "Host announcing the winner(s): <br>", "",
-            "Announce the winner(s) drawn before the broadcast, and remind everyone that to be eligible you must have participated in the marathon within the last 4 hours.", "",
+            "Draw the winner(s) on screen and announce them. Remind everyone that to be eligible you must have participated in the marathon within the last 4 hours.", "",
             "Answer questions from the audience.<br>", "Chat with participants.", "",
             "'''End (Lead Host)'''", "*Thank everyone for joining.<br>", `*Encourage everyone to ${w.keep}.<br>`, "*Mention when the next hangout will be.<br>", "*Wish everyone good luck!", "", NAV_ALL].join("\n");
     });
@@ -243,9 +243,10 @@ export function hostTasksPage(d, v, slots, shared = {}) {
         "=== Prize Drawing ===",
         `#Open [${DRAW_TOOL} WikiTree Prize Draw] (the marathon drawing tool)`,
         `##Enter the host code: ${code || "[HOST CODE]"} then click "Unlock"`,
-        "##Enter how many prize draws are indicated on the [[#Hangouts|hangouts]] table for your livecast.",
-        "##Enter the studio hosts (non-Team) in the studio, they are ineligible for the current livecast only",
-        "##Draw settings; select your preference for drum roll, applause, and spin length.",
+        `##Check that ${d.word} is picked and LIVE is on. (TEST is for practice: nothing is saved.)`,
+        "##Check the livecast number and the number of winners. The tool fills them in.",
+        "##Check the studio hosts. Those who signed up for this livecast are added for you, so add anyone else in the studio. They can't win this livecast.",
+        "##If you want, open \"Draw settings\" to choose the drum roll, applause, and spin length.",
         '##Click "Continue"',
         "#Share your screen/tab. Be sure to select \"share audio\" as well if you want the sound effects.",
         "",
@@ -260,7 +261,7 @@ export function hostTasksPage(d, v, slots, shared = {}) {
         "# '''Anyone''': Watch for general comments that are popped up and respond to them.",
         "# '''Anyone''': Share interesting tidbits from the event, since the last hangout",
         "# '''Anyone''': Describe the rules for the prize during the hangout:<br><blockquote>''\"To win you must have participated in the marathon in the last 4 hours.\"''</blockquote>",
-        "# '''Anyone''': Click the button to \"Draw\", do this as many times as you have winners, then click to show winners. (Make sure the button says \"Sound on\", in the lower left corner of the page)",
+        "# '''Anyone''': Click the WikiTree logo to draw. For more than one winner, click \"Draw next winner\", then \"Show all winners\". (Make sure the button at the top right says \"Sound on\".)",
         "# '''Everyone''': Have fun!!!",
         "",
         "=== Wrapping it up ===",
@@ -269,7 +270,7 @@ export function hostTasksPage(d, v, slots, shared = {}) {
         "* '''Host''': Click on \"End Broadcast\", it will automatically play the outro video. It will still be live for a few seconds so don't say anything right after you end it that you don't want everyone to hear. :-)",
         "{{Image|file=SIFW-42.png", "|caption=End stream button(s) in StreamYard", "}}",
         "",
-        "* '''Anyone''': Add the names of the winners to the [[Space:Prize_Winners#Current Prize Winners|Winners table]]. The draw tool provides the rows in wiki markup for you on the last screen.",
+        "* '''Anyone''': Click \"Prize winners table\" in the drawing tool, then \"Copy to clipboard\", and add the rows to the [[Space:Prize_Winners#Current Prize Winners|Winners table]].",
         "",
         "== Hangouts ==",
         "",

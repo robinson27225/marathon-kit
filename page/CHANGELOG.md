@@ -3,6 +3,11 @@
 The current version is in the page footer. To release: change `VERSION` and `RELEASED` in `js/config.js` and `version` in
 `package.json`, and add an entry here (a test checks that they agree).
 
+## 0.16.5 (30 December 2026)
+- **The Host Tasks page matches the drawing tool.** Its Prize Drawing steps follow the tool's screens: the marathon, livecast number, number of winners, and signed-up studio hosts fill in by themselves. It says winners are drawn on screen during the livecast, and that the Sound on button is at the top right.
+- **A Clean-a-Thon draws one name at each livecast,** like a Connect-a-Thon. Numbers you changed yourself are kept.
+- **Checklist:** the drawing tool step now says what to check in the tool's Admin view.
+
 ## 0.16.4 (29 December 2026)
 - **Source-a-Thon XII has its participant badge,** `source_a_thon_2027`. It fills in by itself where the field was blank.
 - Links in the green header, such as Sign out, are darker and easier to read.

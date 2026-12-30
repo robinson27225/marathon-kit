@@ -1,6 +1,6 @@
 // Settings. Anyone can read this file on the server, so nothing private goes in it (no sheet links, codes, or addresses).
-export const VERSION = "0.16.4";
-export const RELEASED = "29 December 2026";
+export const VERSION = "0.16.5";
+export const RELEASED = "30 December 2026";
 export const ET = "America/New_York";
 
 // The WikiTree Team: these WikiTree IDs can open the Marathon Kit by signing in with WikiTree. To add or remove someone, change

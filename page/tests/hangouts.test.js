@@ -76,6 +76,9 @@ test("Host Tasks page: Connect-a-Thon words, post links, and the host code typed
     assert.ok(text.includes("* [[Help:Connect-a-Thon|Help page]] & Questions post: {{G2GLink|2100001}} & Guess the total post: {{G2GLink|2100002}}"));
     assert.ok(text.includes("* Spread the word: {{G2GLink|2100003}} & Share a [[Space:Connecting Selfies|Connecting Selfie]]? {{G2GLink|2100004}}"));
     assert.ok(text.includes("##Enter the host code: CODE-FROM-FORM then click"));
+    assert.ok(text.includes("##Check that Connect-a-Thon is picked and LIVE is on."));
+    assert.ok(text.includes("Click the WikiTree logo to draw.") && text.includes("at the top right says \"Sound on\""));
+    assert.ok(!text.includes("drawn before the broadcast") && !text.includes("lower left"));
     assert.ok(text.includes("[[Space:Connect-a-Thon_Host_Tasks#Quick_Links|here]]"));
     assert.ok(text.includes("*Encourage everyone to keep making connections.<br>"));
     assert.ok(text.includes("* Read the current total of profiles added") || text.includes("Read the current total of profiles added"));
@@ -148,7 +151,7 @@ test("state: the slots are saved and opened again; a broken list is ignored", ()
     assert.ok(!JSON.stringify(toSaved(state)).includes("hostCode"));
 });
 
-test("a Connect-a-Thon draws one name, and October's old numbers are replaced unless they were changed", () => {
+test("a Connect-a-Thon or Clean-a-Thon draws one name, and October's old numbers are replaced unless they were changed", () => {
     const [connect, source] = [EVENTS.find((e) => e.kind === "connect"), EVENTS.find((e) => e.kind === "source")];
     const ones = ["0", ...new Array(18).fill("1")];
     const draws = (state, e) => state.parts[e.id].slots.map((s) => s.draws);
@@ -160,6 +163,7 @@ test("a Connect-a-Thon draws one name, and October's old numbers are replaced un
     assert.deepEqual(draws(fromSaved(old), source), defaultSlots().map((s) => s.draws));
     old.parts[connect.id].slots[1].draws = "5";
     assert.deepEqual(draws(fromSaved(old), connect), old.parts[connect.id].slots.map((s) => s.draws));
+    assert.deepEqual(draws(freshState(), EVENTS.find((e) => e.kind === "clean")), ones);
 });
 
 test("hosts go to the Marathon Desk sheet and come back the same", () => {
