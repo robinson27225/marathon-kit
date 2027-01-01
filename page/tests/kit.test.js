@@ -218,6 +218,15 @@ test("every request the bookmarks make to WikiTree has the app ID", () => {
     }
 });
 
+test("the sign-ups bookmark finds people in the sheet who are no longer signed up on the post", () => {
+    const txt = fs.readFileSync(new URL("../../bookmarks/marathon-signups.txt", import.meta.url), "utf8");
+    const code = decodeURIComponent(txt.trim().split("\n").pop().replace(/^javascript:/, ""));
+    const goneFrom = new Function(`${code.match(/const goneFrom = .*;/)[0]} return goneFrom;`)();
+    const there = new Map([["Example-1", { teams: ["A"] }], ["Example-2", { joining: false }], ["Example-3", { joining: true }]]);
+    const sheet = { "Example-1": "A", "Example-2": "A", "Example-3": "", "Example-4": "B", "Example-5": "B", "Example-6": null };
+    assert.deepEqual(goneFrom(sheet, there, ["Example-5"]), ["Example-2", "Example-4", "Example-6"]);
+});
+
 test("saving and opening", () => {
     const s = starter();
     s.parts["connect-2027-01"].checked.calendar = true;

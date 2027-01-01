@@ -1,4 +1,5 @@
-// Marathon sign-ups bookmark (source). Version 10 (29 December 2026): every page it reads tells WikiTree which app is asking (appId).
+// Marathon sign-ups bookmark (source). Version 11 (31 December 2026): names anyone in the sheet whose sign-up is no longer on the post.
+// Version 10 (29 December 2026): every page it reads tells WikiTree which app is asking (appId).
 // Version 9 (29 December 2026): the app ID is all lower case. Version 8 (29 December 2026): reads every answer from any address of the post. An address
 // with ?show= (where G2G goes after you add an answer) can open the second page, and the first page was missed.
 // Version 7 (26 December 2026): copies only the people who aren't in the sheet yet, and
@@ -180,6 +181,14 @@
     try { allSheets = JSON.parse(localStorage.getItem(SHEET_KEY)) || {}; } catch (e) { /* nothing copied yet */ }
     let inSheet = { ...allSheets[postId] };
     const known = (id) => Object.prototype.hasOwnProperty.call(inSheet, id);
+    // In the sheet, but not signed up on the post any more: their comment was deleted or hidden, or they were added by hand.
+    const goneFrom = (sheet, there, skip) => Object.keys(sheet).filter((id) => !skip.includes(id) && (!there.has(id) || there.get(id).joining === false));
+    const BELONG_KEY = "mk-belong-in-sheet";
+    let allBelong = {};
+    try { allBelong = JSON.parse(localStorage.getItem(BELONG_KEY)) || {}; } catch (e) { /* nobody yet */ }
+    const belong = allBelong[postId] = allBelong[postId] || [];
+    // If part of the post couldn't be read, someone who is still signed up would look gone.
+    const wholePost = !problems.length;
     const links = teams.map((t) => t.team + "\t" + t.anchor).join("\n");
 
     const copier = (label, text, then) => {
@@ -310,6 +319,36 @@
         d.style.cssText = "margin-top:8px;font-size:13px";
         return [d];
     };
+    const goneList = (ids) => {
+        if (!ids.length) return [];
+        const save = (where, what) => {
+            try { localStorage.setItem(where, JSON.stringify(what)); } catch (e) { problems.push("This browser couldn't save that, so they will be listed again next time."); }
+            show();
+        };
+        const rows = ids.map((id) => {
+            const button = (label, onclick) => {
+                const b = el("button", { type: "button", textContent: label, onclick });
+                b.setAttribute("aria-label", label + ": " + id);
+                b.style.cssText = "margin:2px 6px 0 0;padding:2px 8px";
+                return b;
+            };
+            const li = el("li", {}, id + ": " + (inSheet[id] || "no team") + " in the sheet", el("br"),
+                button("I've taken them out", () => {
+                    delete inSheet[id];
+                    if (allSheets[postId]) delete allSheets[postId][id];
+                    save(SHEET_KEY, allSheets);
+                }),
+                button("They belong in the sheet", () => { belong.push(id); save(BELONG_KEY, allBelong); }));
+            li.style.marginTop = "6px";
+            return li;
+        });
+        const ul = el("ul", {}, ...rows);
+        ul.style.cssText = "margin:2px 0 0;padding-left:20px";
+        const d = el("div", {}, el("b", { textContent: "In the sheet, but no sign-up on the post" }),
+            el("div", { textContent: "Their comment was deleted or hidden, or they were added by hand. If they withdrew, delete their row. If they are changing teams, change their team in the sheet." }), ul);
+        d.style.cssText = "margin-top:8px;font-size:13px";
+        return [d];
+    };
     // For the first time, and for when a copy never made it into the sheet: paste the sheet's own list here.
     const fromSheet = (first) => {
         const area = el("textarea", { rows: 3, placeholder: "Paste columns A to C here" });
@@ -365,8 +404,9 @@
         const fresh = kept.filter(([id]) => !known(id));
         const teamless = fresh.filter(([, p]) => !p.teams.length).length;
         const changed = kept.filter(([id, p]) => known(id) && inSheet[id] !== null && p.teams.length && !p.teams.some((t) => key(t) === key(inSheet[id])));
+        const gone = wholePost ? goneFrom(inSheet, people, [asker, ...belong]) : [];
         const off = unsigned.length + unknown.length;
-        status.textContent = (first ? "" : (fresh.length || "No") + " new sign-up" + (fresh.length === 1 ? "" : "s") + ". ") + kept.length + " people on " + (sizes.length - empty.length) + " teams." + (teamless ? " " + teamless + (first ? "" : " new") + (teamless === 1 ? " person needs" : " people need") + " a team." : "") + (off ? " " + off + " left off." : "");
+        status.textContent = (first ? "" : (fresh.length || "No") + " new sign-up" + (fresh.length === 1 ? "" : "s") + ". ") + kept.length + " people on " + (sizes.length - empty.length) + " teams." + (teamless ? " " + teamless + (first ? "" : " new") + (teamless === 1 ? " person needs" : " people need") + " a team." : "") + (off ? " " + off + " left off." : "") + (gone.length ? " " + gone.length + " in the sheet but not on the post." : "");
         const copiers = [];
         if (kept.length && !trouble) {
             if (!first && fresh.length) copiers.push(copier("Copy " + fresh.length + " new for the sheet", rowsOf(fresh), () => remember(teamsOf(fresh))));
@@ -386,6 +426,7 @@
             ...list("Couldn't check the Honor Code (left off)", unknown.map(named), "#cc0000"),
             ...list("Haven't signed the Honor Code (left off)", unsigned.map((x) => named(x) + (known(x[0]) ? " (take them out of the sheet)" : ""))),
             ...(changed.length ? [...list("In the sheet with a different team", changed.map(([id, p]) => person({ id, name: p.name }) + ": " + (inSheet[id] || "no team") + " in the sheet, " + p.teams.join(" and ") + " here")), updated] : []),
+            ...goneList(gone),
             ...list("On two teams (listed under the one they joined first)", kept.filter(([, p]) => p.teams.length > 1).map(named)),
             ...picker("Asked for help choosing a team", inOrder.filter(([id, p]) => p.asked && !known(id) && honor.get(id) === "yes")),
             ...picker("Wrote in the wrong place (pick a team if they're signing up)", inOrder.filter(([id, p]) => p.lost && !known(id) && (!p.joining || honor.get(id) === "yes"))),

@@ -3,6 +3,10 @@
 The current version is in the page footer. To release: change `VERSION` and `RELEASED` in `js/config.js` and `version` in
 `package.json`, and add an entry here (a test checks that they agree).
 
+## 0.16.6 (31 December 2026)
+- **Marathon sign-ups bookmark, version 11:** names anyone who is in the sheet but no longer signed up on the post, such as someone who withdrew and had their comment deleted. Before, they stayed in the sheet with no warning.
+- **Checklist:** the step for watching registration says what to do when someone withdraws or joined the wrong team.
+
 ## 0.16.5 (30 December 2026)
 - **The Host Tasks page matches the drawing tool.** Its Prize Drawing steps follow the tool's screens: the marathon, livecast number, number of winners, and signed-up studio hosts fill in by themselves. It says winners are drawn on screen during the livecast, and that the Sound on button is at the top right.
 - **A Clean-a-Thon draws one name at each livecast,** like a Connect-a-Thon. Numbers you changed yourself are kept.
